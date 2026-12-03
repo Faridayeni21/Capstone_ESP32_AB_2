@@ -135,4 +135,4 @@ Flash kembali firmware produksi (BLE/UDP) yang sesuai dengan tiap insole.
 
 ## Dokumentasi dan bukti
 
-Simpan folder `rekaman/` (log + screenshot + catatan) dan semua folder `hasil_*`. Buat cadangan di dua tempat (mis. Google Drive dan GitHub) supaya tidak hilang lagi. Log memuat waktu tiap baris dan penanda, sehingga dapat dipakai sebagai bukti pelaksanaan uji. Bila diunggah ke GitHub, unggah dari akun sendiri; hasil build dan `sdkconfig` tetap diabaikan oleh `.gitignore`. Jelaskan pekerjaan yang benar-benar dilakukan, termasuk bila memakai source bersama dari tim atau alat bantu.
+Simpan folder `rekaman/` (log + screenshot + catatan) dan semua folder `hasil_*`. Buat cadangan data agar tidak hilang. Log memuat waktu tiap baris dan penanda, sehingga dapat dipakai sebagai bukti pelaksanaan uji. Hasil build dan `sdkconfig` akan diabaikan oleh `.gitignore`.
